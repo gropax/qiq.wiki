@@ -1,1 +1,1 @@
-Welcome to the qiq wiki!
+Welcome to the qiq-client wiki!
