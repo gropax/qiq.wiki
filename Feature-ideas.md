@@ -1,3 +1,11 @@
+## List of possible extensions/programs
+* Learning suggestions
+* Redaction of texts
+* Model language patterns (natural language, programming languages)
+* Create and model philosophical systems
+* Create and oppose arguments
+* Records memories or dreams
+
 ### Learning project
 I want to be told the list of learning projects I created in the past. One of my problems is that I want to learn many things want I am busy, but don't remember anything while at rest. Therefore, I want to store these learning tasks in a place I can easily retrieve data from.
 ```
